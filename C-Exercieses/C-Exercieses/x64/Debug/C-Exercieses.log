@@ -1,0 +1,3 @@
+﻿  C-Exercieses.cpp
+C:\Users\alios\source\repos\C-Exercieses\C-Exercieses\C-Exercieses.cpp(116,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  C-Exercieses.vcxproj -> C:\Users\alios\source\repos\C-Exercieses\x64\Debug\C-Exercieses.exe
